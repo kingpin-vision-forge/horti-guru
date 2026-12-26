@@ -1,8 +1,8 @@
 # Placeholders checklist
 
-> **Every token below now holds MOCK data for client review.** Nothing in it is
-> real. The phone, WhatsApp, email, UPI ID, address, testimonials and team are
-> invented, and must be replaced with the client's real details before launch.
+> **This file contains a mix of real and mock client-review data.** The phone,
+> WhatsApp and UPI details are real. The email, address, testimonials and team
+> are mock data and must be replaced before launch.
 
 The mechanism: a value that starts with `[` is treated as unfilled. It is left
 out of structured data, and phone, WhatsApp, email, UPI and map links stay inert.
@@ -15,8 +15,9 @@ off again, put its `[TOKEN]` back.
 
 | Token | Mock value | What it needs |
 |---|---|---|
-| `PHONE` | `+91 90000 12345` | Main phone number with country code. |
-| `WHATSAPP` | `+91 90000 12345` | WhatsApp business number with country code. **Every form and the checkout hand off here; nothing is sent anywhere else.** |
+| `PHONE` / `PHONE_SECONDARY` | `+91 99023 33416` / `+91 99023 33716` (real) | Public call numbers with country code. |
+| `WHATSAPP` / `WHATSAPP_SECONDARY` | `+91 99023 33416` / `+91 99023 33716` (real) | Public WhatsApp numbers. Forms and checkout hand off to the primary number. |
+| `WHATSAPP_MEMBERS` | `+91 93537 49395` (real) | WhatsApp-only number reserved for members. |
 | `EMAIL` | `hello@hortiguru.in` | Public email address. |
 | `UPI_ID` | `8618599158@ybl` (real, PhonePe, SASHA HARISH) | UPI ID payments go to. Enables the Google Pay, PhonePe and UPI buttons in checkout. |
 | `UPI_QR` | `/img/upi-qr.png` (real, scannable) | Path to the real UPI QR image in `public/img/`. Must encode the same UPI ID as `UPI_ID`. |

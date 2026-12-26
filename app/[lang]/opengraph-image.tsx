@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Horti Guru: season-long crop advice for ginger, turmeric, arecanut, banana and pepper growers in Karnataka";
+export const alt = "Horti Guru: season-long crop advice for horticultural crops in Karnataka";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const dynamic = "force-static";
@@ -17,7 +17,7 @@ export default function OpengraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 64, fontWeight: 700, lineHeight: 1.08, letterSpacing: -1.5, maxWidth: 960 }}>
-            Season-long crop advisory for ginger, turmeric, arecanut, banana and pepper growers
+            Season-long crop advisory for horticultural crops
           </div>
           <div style={{ display: "flex", gap: 6, marginTop: 48 }}>
             {segments.map((m, i) => (

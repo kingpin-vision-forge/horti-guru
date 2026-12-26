@@ -44,6 +44,7 @@ type Content = {
     sub: string;
     call: string;
     whatsapp: string;
+    membersWhatsapp: string;
     fastest: string;
     email: string;
     visit: string;
@@ -99,6 +100,7 @@ const en: Content = {
     sub: "Send a photograph of your problem on WhatsApp, call us, or visit the office.",
     call: "Call",
     whatsapp: "WhatsApp",
+    membersWhatsapp: "WhatsApp for members only",
     fastest: "Fastest reply",
     email: "Email",
     visit: "Visit",
@@ -154,6 +156,7 @@ const kn: Content = {
     sub: "ನಿಮ್ಮ ಸಮಸ್ಯೆಯ ಫೋಟೋವನ್ನು ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಕಳುಹಿಸಿ, ಕರೆ ಮಾಡಿ, ಅಥವಾ ಕಚೇರಿಗೆ ಬನ್ನಿ.",
     call: "ಕರೆ ಮಾಡಿ",
     whatsapp: "ವಾಟ್ಸಾಪ್",
+    membersWhatsapp: "ಸದಸ್ಯರಿಗೆ ಮಾತ್ರ ವಾಟ್ಸಾಪ್",
     fastest: "ಅತಿ ವೇಗದ ಉತ್ತರ",
     email: "ಇಮೇಲ್",
     visit: "ಭೇಟಿ ನೀಡಿ",
@@ -209,6 +212,7 @@ const hi: Content = {
     sub: "अपनी समस्या की फ़ोटो व्हाट्सऐप पर भेजें, कॉल करें, या दफ़्तर आएँ।",
     call: "कॉल करें",
     whatsapp: "व्हाट्सऐप",
+    membersWhatsapp: "केवल सदस्यों के लिए व्हाट्सऐप",
     fastest: "सबसे तेज़ जवाब",
     email: "ईमेल",
     visit: "दफ़्तर आएँ",

@@ -20,6 +20,10 @@ type Props = {
   services: CheckoutService[];
   crops: string[];
   upiId: string;
+  /** Bank-registered payee name; must match the UPI ID or apps decline. */
+  upiName: string;
+  /** Deep-link buttons into payment apps; only work for merchant UPI IDs. */
+  appButtons: boolean;
   upiReady: boolean;
   qrSrc: string | null;
   whatsappReady: boolean;
@@ -52,7 +56,7 @@ function makeRef() {
   return `HG-${ymd}-${tail}`;
 }
 
-export function Checkout({ t, services, crops, upiId, upiReady, qrSrc, whatsappReady, confirmationWindow, notConfigured }: Props) {
+export function Checkout({ t, services, crops, upiId, upiName, appButtons, upiReady, qrSrc, whatsappReady, confirmationWindow, notConfigured }: Props) {
   const params = useSearchParams();
   const initialService = services.some((s) => s.id === params.get("service")) ? params.get("service")! : services[0].id;
   const initialQty = Math.min(MAX, Math.max(1, parseInt(params.get("acres") ?? params.get("qty") ?? "1", 10) || 1));
@@ -122,8 +126,12 @@ export function Checkout({ t, services, crops, upiId, upiReady, qrSrc, whatsappR
   };
 
   const upiParams = useMemo(
-    () => `pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent("Horti Guru")}&am=${total}&cu=INR&tn=${encodeURIComponent(s.ref)}`,
-    [upiId, total, s.ref],
+    // Mirrors the person-to-person QR PhonePe issued for this ID (mc/mode/purpose, real
+    // payee name), adding only amount and note; anything else trips the apps' risk checks.
+    // `pa` stays unencoded: some apps reject "%40" in place of "@".
+    () =>
+      `pa=${upiId}&pn=${encodeURIComponent(upiName)}&mc=0000&mode=02&purpose=00&am=${total.toFixed(2)}&cu=INR&tn=${encodeURIComponent(s.ref)}`,
+    [upiId, upiName, total, s.ref],
   );
 
   // A per-order QR carries the amount and reference, so scanning it needs no typing.
@@ -380,7 +388,9 @@ export function Checkout({ t, services, crops, upiId, upiReady, qrSrc, whatsappR
                 </div>
               </div>
 
-              <div className="mt-8">
+              {!appButtons && <p className="mt-8 text-sm text-slate">{t.sameDevice}</p>}
+
+              {appButtons && <div className="mt-8">
                 <p className="text-sm text-slate">{t.openApp}</p>
                 <div className="mt-3 grid gap-2 sm:grid-cols-3">
                   {(
@@ -400,7 +410,7 @@ export function Checkout({ t, services, crops, upiId, upiReady, qrSrc, whatsappR
                     </a>
                   ))}
                 </div>
-              </div>
+              </div>}
             </div>
 
             <p className="mt-6 text-center font-semibold">{t.reassurance.replace("{window}", confirmationWindow)}</p>

@@ -33,6 +33,7 @@ const hi: Dict = {
       cropAdvisory: "{crop} सलाह",
       phone: "फ़ोन",
       whatsapp: "व्हाट्सऐप",
+      membersWhatsapp: "केवल सदस्यों के लिए व्हाट्सऐप",
       email: "ईमेल",
       address: "पता",
       terms: "नियम और शर्तें",

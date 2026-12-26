@@ -31,6 +31,7 @@ const en = {
       cropAdvisory: "{crop} advisory",
       phone: "Phone",
       whatsapp: "WhatsApp",
+      membersWhatsapp: "WhatsApp for members only",
       email: "Email",
       address: "Address",
       terms: "Terms",
@@ -62,7 +63,7 @@ const en = {
     nowLabel: "Most fields this month",
   },
   home: {
-    h1: "Season-long crop advice for ginger, turmeric, arecanut, banana and pepper growers",
+    h1: "Season-long crop advice for horticultural crops",
     sub: "Message an expert on WhatsApp through the whole crop cycle. Field visits, soil testing and crop planning across Karnataka.",
     ctaCall: "Talk to an expert, ₹250",
     ctaPackages: "See advisory packages",

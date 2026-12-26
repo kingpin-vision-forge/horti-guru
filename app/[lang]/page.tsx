@@ -9,15 +9,10 @@ import { CallBand } from "@/components/ui/CallBand";
 import { LongForm } from "@/components/ui/LongForm";
 import { Photo } from "@/components/ui/Photo";
 import { ScaleStrip } from "@/components/ui/ScaleStrip";
-import { SeasonBar } from "@/components/ui/SeasonBar";
 import { fill, getDictionary } from "@/lib/dictionaries";
 import { href, type Locale } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/metadata";
 import { breadcrumbNode, graph, siteNodes } from "@/lib/schema";
-import { RHIZOME_CALENDAR, stageForMonth } from "@/lib/season";
-
-// The hero bar marks where most fields are this month, so refresh daily.
-export const revalidate = 86400;
 
 type Props = { params: Promise<{ lang: Locale }> };
 
@@ -27,16 +22,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return buildMetadata({ lang, path: "/", title: t.meta.homeTitle, description: t.meta.homeDescription });
 }
 
-function currentMonthIST() {
-  return Number(new Intl.DateTimeFormat("en-IN", { month: "numeric", timeZone: "Asia/Kolkata" }).format(new Date()));
-}
-
 export default async function Home({ params }: Props) {
   const { lang } = await params;
   const t = getDictionary(lang);
   const h = t.home;
-  const stages = RHIZOME_CALENDAR.map((s, i) => ({ ...s, label: t.season.stages[i] }));
-  const active = stageForMonth(stages, currentMonthIST());
   const callHref = `${href(lang, "/checkout")}?service=call`;
 
   return (
@@ -57,15 +46,6 @@ export default async function Home({ params }: Props) {
                 {h.ctaPackages}
               </Link>
             </div>
-            <SeasonBar
-              lang={lang}
-              stages={stages}
-              active={active}
-              activeLabel={t.season.nowLabel}
-              caption={t.season.caption}
-              draw="load"
-              className="mt-12 max-w-2xl sm:mt-14"
-            />
           </div>
           <Photo
             photo={images.hero}

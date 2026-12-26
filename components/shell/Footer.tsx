@@ -72,16 +72,22 @@ export function Footer({ lang, t }: { lang: Locale; t: Dict["shell"] }) {
             <div>
               <dt className="text-sm text-paper/60">{f.phone}</dt>
               <dd>
-                <a href={telHref()} className="num text-paper no-underline hover:underline">
-                  {P.PHONE}
-                </a>
+                <div><a href={telHref()} className="num text-paper no-underline hover:underline">{P.PHONE}</a></div>
+                <div><a href={telHref(P.PHONE_SECONDARY)} className="num text-paper no-underline hover:underline">{P.PHONE_SECONDARY}</a></div>
               </dd>
             </div>
             <div>
               <dt className="text-sm text-paper/60">{f.whatsapp}</dt>
               <dd>
-                <a href={whatsappHref()} className="num text-paper no-underline hover:underline">
-                  {P.WHATSAPP}
+                <div><a href={whatsappHref()} className="num text-paper no-underline hover:underline">{P.WHATSAPP}</a></div>
+                <div><a href={whatsappHref(undefined, P.WHATSAPP_SECONDARY)} className="num text-paper no-underline hover:underline">{P.WHATSAPP_SECONDARY}</a></div>
+              </dd>
+            </div>
+            <div>
+              <dt className="text-sm text-paper/60">{f.membersWhatsapp}</dt>
+              <dd>
+                <a href={whatsappHref(undefined, P.WHATSAPP_MEMBERS)} className="num text-paper no-underline hover:underline">
+                  {P.WHATSAPP_MEMBERS}
                 </a>
               </dd>
             </div>

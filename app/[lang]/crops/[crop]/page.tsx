@@ -201,11 +201,13 @@ export default async function CropPage({ params }: Props) {
 
       {c.successStory && (
         <section aria-labelledby="success-story" className="section border-t border-line">
-          <div className="wrap grid gap-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] lg:gap-16">
+          <div className="wrap grid gap-10 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:items-start lg:gap-16">
             <div>
               <h2 id="success-story">{c.successStory.heading}</h2>
-              <blockquote className="mt-7 max-w-[65ch] text-lg leading-relaxed">
-                <p>“{c.successStory.quote}”</p>
+              <blockquote className="mt-7 max-w-[65ch] space-y-4 text-lg leading-relaxed">
+                {c.successStory.letter.map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
               </blockquote>
               <p className="mt-5 text-sm text-slate">
                 <span className="block font-semibold text-ink">{c.successStory.name}</span>

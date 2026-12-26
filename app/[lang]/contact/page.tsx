@@ -61,11 +61,38 @@ export default async function ContactPage({ params }: Props) {
               </a>
             </li>
             <li>
+              <a href={whatsappHref(undefined, P.WHATSAPP_SECONDARY)} className={target}>
+                <Icon d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1L4 20Z" />
+                <span>
+                  <span className="block font-semibold">{c.whatsapp}</span>
+                  <span className="num block text-slate">{P.WHATSAPP_SECONDARY}</span>
+                </span>
+              </a>
+            </li>
+            <li>
               <a href={telHref()} className={target}>
                 <Icon d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
                 <span>
                   <span className="block font-semibold">{c.call}</span>
                   <span className="num block text-slate">{P.PHONE}</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href={telHref(P.PHONE_SECONDARY)} className={target}>
+                <Icon d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+                <span>
+                  <span className="block font-semibold">{c.call}</span>
+                  <span className="num block text-slate">{P.PHONE_SECONDARY}</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a href={whatsappHref(undefined, P.WHATSAPP_MEMBERS)} className={target}>
+                <Icon d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1L4 20Z" />
+                <span>
+                  <span className="block font-semibold">{c.membersWhatsapp}</span>
+                  <span className="num block text-slate">{P.WHATSAPP_MEMBERS}</span>
                 </span>
               </a>
             </li>

@@ -20,7 +20,7 @@ export type CropCopy = {
   };
   successStory?: {
     heading: string;
-    quote: string;
+    letter: string[];
     name: string;
     meta: string;
     metrics: { label: string; value: string }[];

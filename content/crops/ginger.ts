@@ -34,7 +34,16 @@ const ginger: CropData = {
       },
       successStory: {
         heading: "Nandish's ginger success story",
-        quote: "The soil report analysis, fertilizer schedules and recommendations played a very important role throughout my crop cycle. I followed the recommended fertilizer rounds and successfully grew and sold my ginger. A special thanks to Harish Sir and the entire team for the guidance, encouragement and personal support.",
+        letter: [
+          "Hello Guru,",
+          "This is Nandish. I’m happy to share that I’ve sold 720 bags of ginger from 62 guntas of land.",
+          "I’d like to thank you and the entire team for guiding and supporting me throughout my ginger cultivation journey.",
+          "Your team’s soil report analysis, fertilizer schedule, and recommendations played an important role. I followed the recommended fertilizer applications and guidance throughout the crop cycle. Having a clear schedule based on my own soil report helped me grow and sell my ginger successfully.",
+          "I’m truly grateful to everyone who took the time to analyse my soil report, prepare the schedule, and explain what to do.",
+          "A special thank-you to Horti Guru. Your YouTube videos have given me confidence, motivation, and practical knowledge. When I reached out personally, you made time to respond and guide me despite your busy schedule. That personal support meant a lot to me.",
+          "I’ll never forget the difference your guidance, encouragement, and support made in my farming journey. Once again, my heartfelt thanks to Horti Guru and the entire team for everything you’ve done to support me.",
+          "Thank you so much, Guru and team! 🙏",
+        ],
         name: "Nandish",
         meta: "Ginger grower · 62 guntas",
         metrics: [
@@ -118,7 +127,16 @@ const ginger: CropData = {
       },
       successStory: {
         heading: "ನಂದೀಶ್ ಅವರ ಶುಂಠಿ ಯಶೋಗಾಥೆ",
-        quote: "ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ವಿಶ್ಲೇಷಣೆ, ಗೊಬ್ಬರ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಶಿಫಾರಸುಗಳು ನನ್ನ ಬೆಳೆ ಚಕ್ರದುದ್ದಕ್ಕೂ ಬಹಳ ಮುಖ್ಯ ಪಾತ್ರ ವಹಿಸಿವೆ. ಶಿಫಾರಸು ಮಾಡಿದ ಗೊಬ್ಬರ ಹಂತಗಳನ್ನು ಅನುಸರಿಸಿ ಶುಂಠಿಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಬೆಳೆದು ಮಾರಾಟ ಮಾಡಿದ್ದೇನೆ. ಮಾರ್ಗದರ್ಶನ, ಪ್ರೋತ್ಸಾಹ ಮತ್ತು ವೈಯಕ್ತಿಕ ಬೆಂಬಲಕ್ಕಾಗಿ ಹರೀಶ್ ಸರ್ ಮತ್ತು ಇಡೀ ತಂಡಕ್ಕೆ ವಿಶೇಷ ಧನ್ಯವಾದಗಳು.",
+        letter: [
+          "ನಮಸ್ಕಾರ ಗುರುಗಳೇ,",
+          "ನಾನು ನಂದೀಶ್. 62 ಗುಂಟೆ ಜಮೀನಿನಲ್ಲಿ ಬೆಳೆದ ಶುಂಠಿಯ 720 ಚೀಲಗಳನ್ನು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಮಾರಾಟ ಮಾಡಿದ್ದೇನೆ ಎಂದು ಸಂತೋಷದಿಂದ ತಿಳಿಸುತ್ತೇನೆ.",
+          "ಶುಂಠಿ ಕೃಷಿಯ ಉದ್ದಕ್ಕೂ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಬೆಂಬಲ ನೀಡಿದ ನಿಮಗೂ ಇಡೀ ತಂಡಕ್ಕೂ ಹೃತ್ಪೂರ್ವಕ ಧನ್ಯವಾದಗಳು.",
+          "ನಿಮ್ಮ ತಂಡದ ಮಣ್ಣು ಪರೀಕ್ಷಾ ವರದಿಯ ವಿಶ್ಲೇಷಣೆ, ಗೊಬ್ಬರ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಶಿಫಾರಸುಗಳು ಬಹಳ ನೆರವಾದವು. ಬೆಳೆ ಚಕ್ರದುದ್ದಕ್ಕೂ ಸೂಚಿಸಿದಂತೆ ಗೊಬ್ಬರ ಹಾಕಿ, ಮಾರ್ಗದರ್ಶನವನ್ನು ಅನುಸರಿಸಿದೆ. ನನ್ನ ಮಣ್ಣಿನ ವರದಿಯ ಆಧಾರದ ಮೇಲೆ ಸಿದ್ಧಪಡಿಸಿದ ವೇಳಾಪಟ್ಟಿಯು ಶುಂಠಿಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಬೆಳೆದು ಮಾರಾಟ ಮಾಡಲು ನೆರವಾಯಿತು.",
+          "ವರದಿಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ, ವೇಳಾಪಟ್ಟಿ ಸಿದ್ಧಪಡಿಸಿ, ಏನು ಮಾಡಬೇಕೆಂದು ವಿವರಿಸಲು ಸಮಯ ಕೊಟ್ಟ ತಂಡದ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ನಾನು ಕೃತಜ್ಞನಾಗಿದ್ದೇನೆ.",
+          "Horti Guru ಅವರಿಗೆ ವಿಶೇಷ ಧನ್ಯವಾದಗಳು. ನಿಮ್ಮ YouTube ವೀಡಿಯೊಗಳು ನನಗೆ ಆತ್ಮವಿಶ್ವಾಸ, ಪ್ರೇರಣೆ ಮತ್ತು ಉಪಯುಕ್ತ ಜ್ಞಾನ ನೀಡಿವೆ. ನಾನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿದಾಗ, ನಿಮ್ಮ ಬಿಡುವಿಲ್ಲದ ವೇಳೆಯಲ್ಲೂ ಪ್ರತಿಕ್ರಿಯಿಸಿ ಮಾರ್ಗದರ್ಶನ ನೀಡಿದಿರಿ. ಆ ವೈಯಕ್ತಿಕ ಬೆಂಬಲ ನನಗೆ ಬಹಳ ಮುಖ್ಯವಾಗಿತ್ತು.",
+          "ನಿಮ್ಮ ಮಾರ್ಗದರ್ಶನ, ಪ್ರೋತ್ಸಾಹ ಮತ್ತು ಬೆಂಬಲ ನನ್ನ ಕೃಷಿಯಲ್ಲಿ ತಂದ ಬದಲಾವಣೆಯನ್ನು ಎಂದಿಗೂ ಮರೆಯುವುದಿಲ್ಲ. ಮತ್ತೊಮ್ಮೆ Horti Guru ಹಾಗೂ ಇಡೀ ತಂಡಕ್ಕೆ ಹೃತ್ಪೂರ್ವಕ ಧನ್ಯವಾದಗಳು.",
+          "ಗುರುಗಳಿಗೂ ತಂಡಕ್ಕೂ ತುಂಬು ಹೃದಯದ ಧನ್ಯವಾದಗಳು! 🙏",
+        ],
         name: "ನಂದೀಶ್",
         meta: "ಶುಂಠಿ ಬೆಳೆಗಾರ · 62 ಗುಂಟೆ",
         metrics: [
@@ -202,7 +220,16 @@ const ginger: CropData = {
       },
       successStory: {
         heading: "नंदीश की अदरक सफलता की कहानी",
-        quote: "मिट्टी रिपोर्ट के विश्लेषण, खाद कार्यक्रम और सिफ़ारिशों ने पूरे फ़सल चक्र में बहुत महत्वपूर्ण भूमिका निभाई। मैंने सुझाए गए खाद चरणों का पालन किया और अदरक सफलतापूर्वक उगाकर बेचा। मार्गदर्शन, प्रोत्साहन और व्यक्तिगत सहयोग के लिए हरीश सर और पूरी टीम का विशेष धन्यवाद।",
+        letter: [
+          "नमस्कार गुरु जी,",
+          "मैं नदीश हूँ। मुझे यह बताते हुए खुशी है कि मैंने 62 गुंटे में उगाए अदरक के 720 बोरे बाज़ार में बेचे।",
+          "अदरक की खेती के पूरे सफ़र में मार्गदर्शन और सहयोग के लिए आपका और पूरी टीम का दिल से धन्यवाद।",
+          "आपकी टीम ने मिट्टी की रिपोर्ट का विश्लेषण किया, खाद का शेड्यूल बनाया और ज़रूरी सुझाव दिए। मैंने पूरे फ़सल चक्र में सुझाए गए समय पर खाद दी और आपके मार्गदर्शन का पालन किया। मेरी मिट्टी की रिपोर्ट पर आधारित इस शेड्यूल ने अदरक सफलतापूर्वक उगाने और बेचने में मेरी मदद की।",
+          "रिपोर्ट समझने, शेड्यूल बनाने और मुझे आगे के कदम बताने के लिए समय देने वाले टीम के हर सदस्य का मैं आभारी हूँ।",
+          "Horti Guru का विशेष धन्यवाद। आपके YouTube वीडियो से मुझे आत्मविश्वास, प्रेरणा और काम की जानकारी मिली। जब मैंने सीधे आपसे सलाह माँगी, तो आपने व्यस्त होने के बावजूद जवाब दिया और मेरा मार्गदर्शन किया। यह व्यक्तिगत सहयोग मेरे लिए बहुत मायने रखता है।",
+          "आपके मार्गदर्शन, प्रोत्साहन और सहयोग से मेरी खेती में जो फ़र्क़ आया, उसे मैं कभी नहीं भूलूँगा। एक बार फिर Horti Guru और पूरी टीम को दिल से धन्यवाद।",
+          "बहुत-बहुत धन्यवाद, गुरु जी और पूरी टीम! 🙏",
+        ],
         name: "नंदीश",
         meta: "अदरक उत्पादक · 62 गुंटे",
         metrics: [

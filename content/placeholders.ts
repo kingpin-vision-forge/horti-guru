@@ -3,19 +3,31 @@
  * everywhere. See content/placeholders.md for what each one needs.
  * While a value still starts with "[", the site treats it as unfilled.
  *
- * MOCK VALUES FOR CLIENT REVIEW. The UPI ID and QR are real. The phone, WhatsApp, email, address,
- * testimonials and team below are invented. Replace all of them with real
+ * MOCK VALUES FOR CLIENT REVIEW. The UPI ID, QR, phone and WhatsApp numbers are real.
+ * The email, address, testimonials and team below are invented. Replace all mock
  * details before launch.
  */
+/**
+ * true only for a merchant (business) UPI ID. PhonePe and Google Pay decline payments
+ * opened from a website button to a personal ID, so checkout hides its app buttons.
+ * Kept outside P because P holds only text.
+ */
+export const UPI_MERCHANT = false;
+
 export const P = {
   METRIC_ACRES: "1,200+",
   METRIC_GROWERS: "850+",
   METRIC_YEARS: "12",
 
-  PHONE: "+91 91640 49808",
-  WHATSAPP: "+91 91640 49808",
+  PHONE: "+91 99023 33416",
+  PHONE_SECONDARY: "+91 99023 33716",
+  WHATSAPP: "+91 99023 33416",
+  WHATSAPP_SECONDARY: "+91 99023 33716",
+  WHATSAPP_MEMBERS: "+91 93537 49395",
   EMAIL: "hello@hortiguru.in",
   UPI_ID: "8618599158@ybl",
+  // Must match the bank-registered name on UPI_ID; a mismatch makes UPI apps decline.
+  UPI_NAME: "SASHA HARISH",
   UPI_QR: "/img/upi-qr.png",
 
   ADDRESS_STREET: "#14, 2nd Cross, Vinoba Nagar",

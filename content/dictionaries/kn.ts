@@ -33,6 +33,7 @@ const kn: Dict = {
       cropAdvisory: "{crop} ಸಲಹೆ",
       phone: "ದೂರವಾಣಿ",
       whatsapp: "ವಾಟ್ಸಾಪ್",
+      membersWhatsapp: "ಸದಸ್ಯರಿಗೆ ಮಾತ್ರ ವಾಟ್ಸಾಪ್",
       email: "ಇಮೇಲ್",
       address: "ವಿಳಾಸ",
       terms: "ನಿಯಮಗಳು",

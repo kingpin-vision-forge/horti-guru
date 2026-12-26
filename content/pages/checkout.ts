@@ -33,6 +33,8 @@ export type CheckoutText = {
   copied: string;
   openApp: string;
   anyApp: string;
+  /** Shown instead of the app buttons when the UPI ID is personal (apps block website-opened payments to it). */
+  sameDevice: string;
   reassurance: string;
   paid: string;
   // Step 4
@@ -87,6 +89,7 @@ const en: CheckoutText = {
   copied: "Copied",
   openApp: "Or open your app",
   anyApp: "Other UPI app",
+  sameDevice: "Paying on this phone? Take a screenshot of the QR, open PhonePe or Google Pay, tap Scan and pick the screenshot from your gallery. Or copy the UPI ID above and pay to it. Enter the exact amount.",
   reassurance: "Payment goes directly to Horti Guru. We confirm within {window}.",
   paid: "I have paid",
   confirmIntro: "This is how we match your payment to your order.",
@@ -143,6 +146,7 @@ const kn: CheckoutText = {
   copied: "ನಕಲಿಸಲಾಗಿದೆ",
   openApp: "ಅಥವಾ ನಿಮ್ಮ ಆ್ಯಪ್ ತೆರೆಯಿರಿ",
   anyApp: "ಇತರ UPI ಆ್ಯಪ್",
+  sameDevice: "ಇದೇ ಫೋನ್‌ನಲ್ಲಿ ಪಾವತಿಸುತ್ತಿದ್ದೀರಾ? QR ನ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದು, PhonePe ಅಥವಾ Google Pay ತೆರೆದು, Scan ಒತ್ತಿ ಗ್ಯಾಲರಿಯಿಂದ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಆಯ್ಕೆಮಾಡಿ. ಅಥವಾ ಮೇಲಿನ UPI ಐಡಿ ನಕಲಿಸಿ ಅದಕ್ಕೆ ಪಾವತಿಸಿ. ನಿಖರ ಮೊತ್ತವನ್ನು ನಮೂದಿಸಿ.",
   reassurance: "ಪಾವತಿ ನೇರವಾಗಿ Horti Guru ಗೆ ಹೋಗುತ್ತದೆ. {window} ಒಳಗೆ ದೃಢೀಕರಿಸುತ್ತೇವೆ.",
   paid: "ನಾನು ಪಾವತಿಸಿದ್ದೇನೆ",
   confirmIntro: "ಈ ಮೂಲಕ ನಿಮ್ಮ ಪಾವತಿಯನ್ನು ನಿಮ್ಮ ಆರ್ಡರ್‌ಗೆ ಹೊಂದಿಸುತ್ತೇವೆ.",
@@ -199,6 +203,7 @@ const hi: CheckoutText = {
   copied: "कॉपी हो गया",
   openApp: "या अपना ऐप खोलें",
   anyApp: "दूसरा UPI ऐप",
+  sameDevice: "इसी फ़ोन से भुगतान कर रहे हैं? QR का स्क्रीनशॉट लें, PhonePe या Google Pay खोलें, Scan दबाएँ और गैलरी से स्क्रीनशॉट चुनें। या ऊपर दी गई UPI आईडी कॉपी करके उस पर भुगतान करें। सही राशि डालें।",
   reassurance: "भुगतान सीधे Horti Guru को जाता है। हम {window} के भीतर पुष्टि करते हैं।",
   paid: "मैंने भुगतान कर दिया",
   confirmIntro: "इसी से हम आपके भुगतान को आपके ऑर्डर से मिलाते हैं।",

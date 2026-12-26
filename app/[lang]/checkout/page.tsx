@@ -6,7 +6,7 @@ import checkout from "@/content/pages/checkout";
 import consultancy from "@/content/pages/consultancy";
 import equipment from "@/content/pages/equipment";
 import lab from "@/content/pages/lab";
-import { P, isFilled } from "@/content/placeholders";
+import { P, UPI_MERCHANT, isFilled } from "@/content/placeholders";
 import { Checkout, type CheckoutService } from "@/components/checkout/Checkout";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumb } from "@/components/shell/Breadcrumb";
@@ -63,6 +63,8 @@ export default async function CheckoutPage({ params }: Props) {
               services={orderableServices(lang)}
               crops={[...cropIds.map((id) => cropNames[id][lang]), t.forms.otherCrop]}
               upiId={P.UPI_ID}
+              upiName={P.UPI_NAME}
+              appButtons={UPI_MERCHANT}
               upiReady={isFilled(P.UPI_ID)}
               qrSrc={isFilled(P.UPI_QR) ? P.UPI_QR : null}
               whatsappReady={isFilled(P.WHATSAPP)}
